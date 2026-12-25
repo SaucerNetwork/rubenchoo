@@ -1,6 +1,6 @@
 'use strict';
 const REPO = 'SaucerNetwork/rubenchoo';
-const COLORES = ['#f2b632', '#f07f2e', '#e4456b', '#6a4bd1', '#2a3bd0', '#1e9bd7', '#17936f', '#eceef4', '#23263a'];
+const COLORES = ['#019ffd', '#02a544', '#fe8106', '#702cc0', '#ee1f56', '#fec001', '#009bc2', '#eceef4', '#1d2130'];
 const $ = id => document.getElementById(id);
 const crear = (tag, props = {}, ...hijos) => { const e = Object.assign(document.createElement(tag), props); e.append(...hijos); return e; };
 let git, datos, sha, cola = [], llave = '', ocupado = false;
@@ -114,7 +114,7 @@ function campos(o, alCambiar = () => {}) {
     entrada('Descripción (opcional)', crear('textarea', { rows: 2 }), 'desc'),
     crear('label', {}, 'Color de fondo'), colores,
     marca('La imagen llena todo el cuadro (se recorta en la cuadrícula)', 'llenar'),
-    marca('Es pixel art (bordes nítidos)', 'pixel')];
+    marca('Es pixel art (bordes nítidos)', 'pixel'), marca('Cuadro ancho, ocupa dos columnas (para banners)', 'ancho')];
 }
 function vista(o, src) {
   const b = crear('div', { className: 'obra' }, crear('img', { src, alt: '' }));
@@ -134,7 +134,7 @@ function agregar(archivos) {
     if (f.size > 25e6) { aviso(`«${f.name}» pesa más de 25 MB. Redúcelo antes de subirlo.`, true); continue; }
     cola.push({ archivo: f, url: URL.createObjectURL(f), o: {
       id: nuevoId(), titulo: f.name.replace(/\.[^.]+$/, '').replace(/[-_]+/g, ' '),
-      categoria: datos.categorias[0].id, desc: '', color: COLORES[cola.length % 7], llenar: false, pixel: false } });
+      categoria: datos.categorias[0].id, desc: '', color: COLORES[cola.length % 6], llenar: false, pixel: false, ancho: false } });
   }
   pintarCola();
 }
@@ -250,27 +250,31 @@ const REDES = ['whatsapp', 'discord', 'instagram', 'tiktok', 'youtube', 'twitch'
 function llenarPerfil() {
   const f = $('formPerfil').elements, p = datos.perfil;
   for (const k of ['nombre', 'oficio', 'sobre']) f[k].value = p[k] || '';
+  f.color.value = p.color || '#009bc2';
+  f.quitarLogo.checked = false;
   for (const k of REDES) f[k].value = (p.enlaces || {})[k] || '';
 }
 $('formPerfil').onsubmit = async e => {
   e.preventDefault();
   const f = e.target.elements;
-  const nuevo = { nombre: f.nombre.value.trim(), oficio: f.oficio.value.trim(), sobre: f.sobre.value.trim(),
+  const nuevo = { nombre: f.nombre.value.trim(), oficio: f.oficio.value.trim(), sobre: f.sobre.value.trim(), color: f.color.value,
     enlaces: Object.fromEntries(REDES.map(k => [k, f[k].value.trim()])) };
-  let archivos = [];
-  if (f.avatar.files[0]) {
+  const archivos = [];
+  if (f.quitarLogo.checked) nuevo.logo = '';
+  for (const [campo, max] of [['avatar', 700], ['logo', 700]]) {
+    if (!f[campo].files[0]) continue;
     try {
-      const img = await cargarImagen(URL.createObjectURL(f.avatar.files[0]));
-      const r = await reducir(img, 480);
-      nuevo.avatar = `img/avatar-${nuevoId()}.${r.ext}`;
-      archivos = [{ ruta: nuevo.avatar, base64: await aBase64(r.blob) }];
-    } catch { return aviso('No se pudo leer la foto.', true); }
+      const img = await cargarImagen(URL.createObjectURL(f[campo].files[0]));
+      const r = await reducir(img, max);
+      nuevo[campo] = `img/${campo}-${nuevoId()}.${r.ext}`;
+      archivos.push({ ruta: nuevo[campo], base64: await aBase64(r.blob) });
+    } catch { return aviso('No se pudo leer la imagen.', true); }
   }
   if (await guardar('Actualizar perfil', d => {
-    const viejo = d.perfil.avatar;
+    const viejas = ['avatar', 'logo'].filter(k => nuevo[k] !== undefined && d.perfil[k]).map(k => d.perfil[k]);
     d.perfil = { ...d.perfil, ...nuevo };
-    return nuevo.avatar && viejo ? [viejo] : [];
-  }, archivos)) f.avatar.value = '';
+    return viejas;
+  }, archivos)) { f.avatar.value = ''; f.logo.value = ''; f.quitarLogo.checked = false; }
 };
 
 const guardada = localStorage.getItem('llave') || sessionStorage.getItem('llave');

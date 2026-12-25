@@ -1,5 +1,5 @@
 body{padding-bottom:60px}
-.cab{display:flex;justify-content:space-between;gap:12px;background:var(--marca);padding:14px 20px}
+.cab{display:flex;justify-content:space-between;gap:12px;background:#009bc2;padding:14px 20px}
 .cab span{display:flex;gap:16px}
 .cab button{text-decoration:underline}
 .estado{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:#fff;color:#111219;border-radius:10px;padding:12px 18px;font-weight:600;z-index:20;width:max-content;max-width:92vw}
@@ -7,7 +7,7 @@ body{padding-bottom:60px}
 #entrar,#panel{max-width:860px;margin:24px auto;padding:0 16px}
 .caja{background:var(--panel);border:1px solid var(--linea);border-radius:14px;padding:24px}
 #entrar{padding:24px}
-.caja h2,.editor h2{font:800 24px var(--titulo);margin-bottom:10px}
+.caja h2,.editor h2{font:400 24px var(--titulo);margin-bottom:10px}
 .caja ol{margin:14px 0 18px 20px}
 .caja p{color:var(--suave);margin:6px 0}
 .caja+.caja{margin-top:20px}
@@ -16,7 +16,7 @@ input:not([type=checkbox]):not([type=file]),select,textarea{display:block;width:
 input[type=file]{display:block;margin-top:6px;max-width:100%}
 .linea{display:flex;gap:8px;align-items:center}
 .principal,.secundario{border-radius:999px;padding:11px 22px;font-weight:600;margin-top:10px}
-.principal{background:var(--marca)}
+.principal{background:#0089ad}
 .principal:disabled{opacity:.5;cursor:wait}
 .secundario{border:1px solid var(--linea)}
 .fila{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
@@ -27,7 +27,7 @@ input[type=file]{display:block;margin-top:6px;max-width:100%}
 .zona.encima,.zona:hover{border-color:var(--oro);background:var(--panel)}
 .zona input{position:absolute;opacity:0;width:1px;height:1px}
 .zona:focus-within{outline:3px solid var(--oro)}
-.zona b{display:block;font:800 22px var(--titulo)}
+.zona b{display:block;font:400 22px var(--titulo)}
 .zona span{color:var(--suave);font-weight:400}
 .ficha{display:grid;grid-template-columns:180px minmax(0,1fr);gap:18px;background:var(--panel);border:1px solid var(--linea);border-radius:14px;padding:16px;margin-top:14px}
 .ficha .obra{align-self:start;cursor:default}

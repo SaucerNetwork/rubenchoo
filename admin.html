@@ -7,7 +7,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://raw.githubusercontent.com; connect-src 'self' https://api.github.com">
 <title>Rubenchoo | Panel</title>
 <link rel="icon" href="img/favicon.svg">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css">
 <link rel="stylesheet" href="admin.css">
 </head>
@@ -57,7 +57,10 @@
       <label>Nombre de marca<input name="nombre" required></label>
       <label>A qué te dedicas<input name="oficio"></label>
       <label>Sobre ti<textarea name="sobre" rows="4"></textarea></label>
-      <label>Foto o logo<input name="avatar" type="file" accept="image/*"></label>
+      <label>Tu personaje o foto (PNG sin fondo queda como pegatina)<input name="avatar" type="file" accept="image/*"></label>
+      <label>Logotipo con tu nombre (opcional, reemplaza el texto)<input name="logo" type="file" accept="image/*"></label>
+      <label class="linea"><input name="quitarLogo" type="checkbox"> Quitar el logotipo y volver al texto</label>
+      <label>Color de la barra lateral<input name="color" type="color"></label>
       <p>Contacto (deja vacío lo que no quieras mostrar; todo esto lo verá cualquiera que abra la web)</p>
       <label>WhatsApp con código de país<input name="whatsapp" inputmode="tel"></label>
       <label>Discord<input name="discord"></label>

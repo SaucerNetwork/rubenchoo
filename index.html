@@ -4,41 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:">
-<title>Rubenchoo | Portafolio de diseño</title>
-<meta name="description" content="Logos, banners, interfaces y modelos 3D diseñados por Rubenchoo.">
-<meta property="og:title" content="Rubenchoo | Portafolio de diseño">
-<meta property="og:description" content="Logos, banners, interfaces y modelos 3D.">
+<title>Rubenchoo | Diseñador gráfico</title>
+<meta name="description" content="Portafolio de Rubenchoo: personajes 3D, logos, banners y cosméticos.">
+<meta property="og:title" content="Rubenchoo | Diseñador gráfico">
 <meta property="og:image" content="https://saucernetwork.github.io/rubenchoo/img/portada.jpg">
 <link rel="icon" href="img/favicon.svg">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css">
 </head>
-<body>
+<body class="portafolio">
+<div class="agua" aria-hidden="true"><img id="aguaIzq" alt=""><img id="aguaDer" alt=""></div>
 <div class="pagina">
   <aside class="barra">
     <img class="avatar" id="avatar" alt="" hidden>
-    <h1 class="marca" id="nombre">Rubenchoo</h1>
+    <h1 class="marca" id="marca"><span id="nombre">Rubenchoo</span></h1>
     <p class="oficio" id="oficio"></p>
-    <nav class="menu" id="menu" aria-label="Categorías"></nav>
-    <p class="sobre" id="sobre"></p>
-    <div class="contacto" id="contacto"></div>
+    <div class="redes" id="redes"></div>
+    <nav class="menu" id="menu" aria-label="Secciones"></nav>
   </aside>
-  <main class="galeria">
-    <h2 class="titulo-seccion" id="seccion"></h2>
-    <div id="contenido"></div>
-  </main>
+  <main id="contenido"></main>
 </div>
 
 <dialog class="visor" id="visor" aria-label="Trabajo ampliado">
-  <button class="v-cerrar" id="vCerrar" aria-label="Cerrar">✕</button>
-  <button class="v-flecha v-ant" id="vAnt" aria-label="Anterior">‹</button>
+  <button class="v-cerrar" id="vCerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button class="v-flecha v-ant" id="vAnt" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
   <figure class="v-escena" id="vEscena"><img id="vImg" alt=""></figure>
-  <button class="v-flecha v-sig" id="vSig" aria-label="Siguiente">›</button>
+  <button class="v-flecha v-sig" id="vSig" aria-label="Siguiente"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
   <div class="v-pie">
-    <div><h3 id="vTitulo"></h3><p id="vDesc"></p></div>
-    <div class="v-acciones"><span id="vCuenta"></span><button id="vEnlace">Copiar enlace</button></div>
+    <h2 id="vTitulo"></h2><p id="vDesc"></p>
+    <p class="v-datos"><span id="vCuenta"></span><button id="vEnlace">Copiar enlace</button></p>
   </div>
-  <div class="v-tira" id="vTira"></div>
 </dialog>
 <script src="app.js"></script>
 </body>

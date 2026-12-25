@@ -2,11 +2,17 @@
  "perfil": {
   "nombre": "Rubenchoo",
   "oficio": "Diseñador gráfico",
-  "sobre": "Logos, banners, interfaces y modelos 3D para servidores, streamers y marcas.",
+  "sobre": "Diseño logos, banners, menús y modelos 3D para servidores de Minecraft, streamers y marcas.",
   "avatar": "img/avatar.webp",
+  "logo": "",
+  "color": "#009bc2",
   "enlaces": {}
  },
  "categorias": [
+  {
+   "id": "personajes",
+   "nombre": "Personajes 3D"
+  },
   {
    "id": "logos",
    "nombre": "Logos"
@@ -16,16 +22,12 @@
    "nombre": "Banners"
   },
   {
+   "id": "items",
+   "nombre": "Ítems y cosméticos"
+  },
+  {
    "id": "interfaces",
-   "nombre": "Menús e interfaces"
-  },
-  {
-   "id": "modelos",
-   "nombre": "Modelos 3D"
-  },
-  {
-   "id": "rangos",
-   "nombre": "Rangos e íconos"
+   "nombre": "Casino e interfaces"
   }
  ],
  "obras": [
@@ -33,144 +35,169 @@
    "id": "logo-network",
    "categoria": "logos",
    "titulo": "Saucerlandia Network",
-   "desc": "Logo principal para una red de servidores de Minecraft.",
-   "color": "#2a3bd0",
+   "desc": "",
+   "color": "#fec001",
    "llenar": false,
    "pixel": true,
+   "ancho": false,
    "img": "img/obras/logo-network.webp",
    "min": "img/min/logo-network.webp"
   },
   {
-   "id": "logo-pixel",
-   "categoria": "logos",
-   "titulo": "Saucerlandia pixel",
-   "desc": "Versión pixel art del logo, con la dirección del servidor.",
-   "color": "#6a4bd1",
+   "id": "armadura-santa",
+   "categoria": "personajes",
+   "titulo": "Armadura Santa",
+   "desc": "",
+   "color": "#02a544",
    "llenar": false,
-   "pixel": true,
-   "img": "img/obras/logo-pixel.webp",
-   "min": "img/min/logo-pixel.webp"
+   "pixel": false,
+   "ancho": false,
+   "img": "img/obras/armadura-santa.webp",
+   "min": "img/min/armadura-santa.webp"
   },
   {
-   "id": "logo-keyall",
-   "categoria": "logos",
-   "titulo": "KeyAll semanal",
-   "desc": "Título para un evento semanal.",
-   "color": "#23263a",
+   "id": "trasgo",
+   "categoria": "personajes",
+   "titulo": "Trasgo navideño",
+   "desc": "",
+   "color": "#702cc0",
    "llenar": false,
-   "pixel": true,
-   "img": "img/obras/logo-keyall.webp",
-   "min": "img/min/logo-keyall.webp"
+   "pixel": false,
+   "ancho": false,
+   "img": "img/obras/trasgo.webp",
+   "min": "img/min/trasgo.webp"
+  },
+  {
+   "id": "armas-hielo",
+   "categoria": "items",
+   "titulo": "Set de armas de hielo",
+   "desc": "",
+   "color": "#ee1f56",
+   "llenar": false,
+   "pixel": false,
+   "ancho": false,
+   "img": "img/obras/armas-hielo.webp",
+   "min": "img/min/armas-hielo.webp"
+  },
+  {
+   "id": "yeti",
+   "categoria": "personajes",
+   "titulo": "Yeti navideño",
+   "desc": "",
+   "color": "#fe8106",
+   "llenar": false,
+   "pixel": false,
+   "ancho": false,
+   "img": "img/obras/yeti.webp",
+   "min": "img/min/yeti.webp"
+  },
+  {
+   "id": "santa",
+   "categoria": "personajes",
+   "titulo": "Santa",
+   "desc": "",
+   "color": "#019ffd",
+   "llenar": false,
+   "pixel": false,
+   "ancho": false,
+   "img": "img/obras/santa.webp",
+   "min": "img/min/santa.webp"
   },
   {
    "id": "banner-santa",
    "categoria": "banners",
    "titulo": "Rango Santa",
-   "desc": "Banner de lanzamiento de un rango navideño.",
-   "color": "#e4456b",
+   "desc": "",
+   "color": "#171327",
    "llenar": false,
    "pixel": false,
+   "ancho": true,
    "img": "img/obras/banner-santa.webp",
    "min": "img/min/banner-santa.webp"
   },
   {
-   "id": "ui-maquinas",
-   "categoria": "modelos",
-   "titulo": "Máquinas de casino",
-   "desc": "Máquinas arcade en varios colores.",
-   "color": "#f2b632",
+   "id": "logo-keyall",
+   "categoria": "logos",
+   "titulo": "KeyAll semanal",
+   "desc": "",
+   "color": "#02a544",
    "llenar": false,
    "pixel": true,
-   "img": "img/obras/ui-maquinas.webp",
-   "min": "img/min/ui-maquinas.webp"
+   "ancho": false,
+   "img": "img/obras/logo-keyall.webp",
+   "min": "img/min/logo-keyall.webp"
   },
   {
-   "id": "ui-ruleta",
+   "id": "armas-caramelo",
+   "categoria": "items",
+   "titulo": "Set de armas de caramelo",
+   "desc": "",
+   "color": "#fec001",
+   "llenar": false,
+   "pixel": false,
+   "ancho": false,
+   "img": "img/obras/armas-caramelo.webp",
+   "min": "img/min/armas-caramelo.webp"
+  },
+  {
+   "id": "alas",
+   "categoria": "items",
+   "titulo": "Alas navideñas",
+   "desc": "",
+   "color": "#702cc0",
+   "llenar": false,
+   "pixel": false,
+   "ancho": false,
+   "img": "img/obras/alas.webp",
+   "min": "img/min/alas.webp"
+  },
+  {
+   "id": "logo-pixel",
+   "categoria": "logos",
+   "titulo": "Saucerlandia pixel",
+   "desc": "",
+   "color": "#ee1f56",
+   "llenar": false,
+   "pixel": true,
+   "ancho": false,
+   "img": "img/obras/logo-pixel.webp",
+   "min": "img/min/logo-pixel.webp"
+  },
+  {
+   "id": "maquinas",
+   "categoria": "interfaces",
+   "titulo": "Máquinas de casino",
+   "desc": "",
+   "color": "#019ffd",
+   "llenar": false,
+   "pixel": true,
+   "ancho": false,
+   "img": "img/obras/maquinas.webp",
+   "min": "img/min/maquinas.webp"
+  },
+  {
+   "id": "ruleta",
    "categoria": "interfaces",
    "titulo": "Ruleta del casino",
-   "desc": "Mesa de ruleta dibujada para jugar dentro del servidor.",
-   "color": "#17936f",
-   "llenar": false,
-   "pixel": true,
-   "img": "img/obras/ui-ruleta.webp",
-   "min": "img/min/ui-ruleta.webp"
-  },
-  {
-   "id": "ui-juegos",
-   "categoria": "interfaces",
-   "titulo": "Pantallas de minijuego",
-   "desc": "Flujo completo de un minijuego: inicio, partida, victoria y derrota.",
-   "color": "#1e9bd7",
-   "llenar": false,
-   "pixel": true,
-   "img": "img/obras/ui-juegos.webp",
-   "min": "img/min/ui-juegos.webp"
-  },
-  {
-   "id": "ui-tops",
-   "categoria": "interfaces",
-   "titulo": "Tablas de posiciones",
-   "desc": "Tres tableros para mostrar a los mejores jugadores.",
-   "color": "#f07f2e",
-   "llenar": false,
-   "pixel": true,
-   "img": "img/obras/ui-tops.webp",
-   "min": "img/min/ui-tops.webp"
-  },
-  {
-   "id": "m-santa",
-   "categoria": "modelos",
-   "titulo": "Armadura Santa",
-   "desc": "Armadura, alas y espada navideñas.",
-   "color": "#eceef4",
+   "desc": "",
+   "color": "#fe8106",
    "llenar": false,
    "pixel": false,
-   "img": "img/obras/m-santa.webp",
-   "min": "img/min/m-santa.webp"
+   "ancho": false,
+   "img": "img/obras/ruleta.webp",
+   "min": "img/min/ruleta.webp"
   },
   {
-   "id": "m-gorros",
-   "categoria": "modelos",
-   "titulo": "Gorros navideños",
-   "desc": "Colección de cosméticos para la cabeza.",
-   "color": "#e4456b",
-   "llenar": true,
-   "pixel": false,
-   "img": "img/obras/m-gorros.webp",
-   "min": "img/min/m-gorros.webp"
-  },
-  {
-   "id": "m-sillas",
-   "categoria": "modelos",
-   "titulo": "Sillas de casino",
-   "desc": "Mobiliario en ocho colores.",
-   "color": "#6a4bd1",
-   "llenar": true,
-   "pixel": false,
-   "img": "img/obras/m-sillas.webp",
-   "min": "img/min/m-sillas.webp"
-  },
-  {
-   "id": "r-santa",
-   "categoria": "rangos",
-   "titulo": "Insignias Santa y Ghost",
-   "desc": "Etiquetas de rango para el chat.",
-   "color": "#23263a",
+   "id": "insignias",
+   "categoria": "items",
+   "titulo": "Insignias de rango",
+   "desc": "",
+   "color": "#1d2130",
    "llenar": false,
    "pixel": true,
-   "img": "img/obras/r-santa.webp",
-   "min": "img/min/r-santa.webp"
-  },
-  {
-   "id": "r-banderas",
-   "categoria": "rangos",
-   "titulo": "Banderas",
-   "desc": "Set de banderas de países en pixel art.",
-   "color": "#2a3bd0",
-   "llenar": false,
-   "pixel": true,
-   "img": "img/obras/r-banderas.webp",
-   "min": "img/min/r-banderas.webp"
+   "ancho": false,
+   "img": "img/obras/insignias.webp",
+   "min": "img/min/insignias.webp"
   }
  ]
 }
