@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:">
+<title>Rubenchoo | Portafolio de diseño</title>
+<meta name="description" content="Logos, banners, interfaces y modelos 3D diseñados por Rubenchoo.">
+<meta property="og:title" content="Rubenchoo | Portafolio de diseño">
+<meta property="og:description" content="Logos, banners, interfaces y modelos 3D.">
+<meta property="og:image" content="https://saucernetwork.github.io/rubenchoo/img/portada.jpg">
+<link rel="icon" href="img/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="pagina">
+  <aside class="barra">
+    <img class="avatar" id="avatar" alt="" hidden>
+    <h1 class="marca" id="nombre">Rubenchoo</h1>
+    <p class="oficio" id="oficio"></p>
+    <nav class="menu" id="menu" aria-label="Categorías"></nav>
+    <p class="sobre" id="sobre"></p>
+    <div class="contacto" id="contacto"></div>
+  </aside>
+  <main class="galeria">
+    <h2 class="titulo-seccion" id="seccion"></h2>
+    <div id="contenido"></div>
+  </main>
+</div>
+
+<dialog class="visor" id="visor" aria-label="Trabajo ampliado">
+  <button class="v-cerrar" id="vCerrar" aria-label="Cerrar">✕</button>
+  <button class="v-flecha v-ant" id="vAnt" aria-label="Anterior">‹</button>
+  <figure class="v-escena" id="vEscena"><img id="vImg" alt=""></figure>
+  <button class="v-flecha v-sig" id="vSig" aria-label="Siguiente">›</button>
+  <div class="v-pie">
+    <div><h3 id="vTitulo"></h3><p id="vDesc"></p></div>
+    <div class="v-acciones"><span id="vCuenta"></span><button id="vEnlace">Copiar enlace</button></div>
+  </div>
+  <div class="v-tira" id="vTira"></div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>

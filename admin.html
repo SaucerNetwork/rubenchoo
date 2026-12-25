@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://raw.githubusercontent.com; connect-src 'self' https://api.github.com">
+<title>Rubenchoo | Panel</title>
+<link rel="icon" href="img/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="cab"><strong>Panel de Rubenchoo</strong><span><a href="./" target="_blank">Ver portafolio</a><button id="salir" hidden>Salir</button></span></header>
+<p class="estado" id="estado" role="status" hidden></p>
+
+<section class="caja" id="entrar">
+  <h2>Entra con tu llave de GitHub</h2>
+  <p>Solo hace falta una vez en cada equipo. La llave permite guardar cambios en el portafolio y nada más.</p>
+  <ol>
+    <li>Abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">crear llave en GitHub</a>.</li>
+    <li>En <b>Resource owner</b> elige <b>SaucerNetwork</b>.</li>
+    <li>En <b>Repository access</b> marca <b>Only select repositories</b> y elige <b>rubenchoo</b>.</li>
+    <li>En <b>Permissions</b> añade <b>Contents</b> con <b>Read and write</b>.</li>
+    <li>Pulsa <b>Generate token</b>, copia la llave y pégala aquí.</li>
+  </ol>
+  <form id="formEntrar">
+    <label>Llave<input id="llave" type="password" autocomplete="off" required></label>
+    <label class="linea"><input id="recordar" type="checkbox" checked> Recordar en este equipo</label>
+    <button class="principal">Entrar</button>
+  </form>
+</section>
+
+<div id="panel" hidden>
+  <nav class="pestanas" id="pestanas">
+    <button data-v="subir" aria-current="true">Subir</button>
+    <button data-v="trabajos">Mis trabajos</button>
+    <button data-v="perfil">Perfil y categorías</button>
+  </nav>
+
+  <section id="v-subir">
+    <label class="zona" id="zona">
+      <input type="file" id="archivos" accept="image/png,image/jpeg,image/webp,image/gif,image/svg+xml" multiple>
+      <b>Arrastra aquí tus diseños</b>
+      <span>o pulsa para elegirlos. PNG, JPG, WebP, GIF o SVG. Los PSD o AI expórtalos antes como PNG.</span>
+    </label>
+    <div id="cola"></div>
+    <button class="principal" id="publicar" hidden></button>
+  </section>
+
+  <section id="v-trabajos" hidden><div class="lista" id="lista"></div></section>
+
+  <section id="v-perfil" hidden>
+    <form id="formPerfil" class="caja">
+      <h2>Perfil</h2>
+      <label>Nombre de marca<input name="nombre" required></label>
+      <label>A qué te dedicas<input name="oficio"></label>
+      <label>Sobre ti<textarea name="sobre" rows="4"></textarea></label>
+      <label>Foto o logo<input name="avatar" type="file" accept="image/*"></label>
+      <p>Contacto (deja vacío lo que no quieras mostrar; todo esto lo verá cualquiera que abra la web)</p>
+      <label>WhatsApp con código de país<input name="whatsapp" inputmode="tel"></label>
+      <label>Discord<input name="discord"></label>
+      <label>Instagram<input name="instagram"></label>
+      <label>TikTok<input name="tiktok"></label>
+      <label>YouTube<input name="youtube"></label>
+      <label>Twitch<input name="twitch"></label>
+      <label>Correo<input name="email" type="email"></label>
+      <button class="principal">Guardar perfil</button>
+    </form>
+    <div class="caja">
+      <h2>Categorías</h2>
+      <div id="categorias"></div>
+      <form id="formCategoria" class="fila"><input id="nuevaCategoria" placeholder="Nueva categoría" required><button class="secundario">Añadir</button></form>
+    </div>
+  </section>
+</div>
+
+<dialog id="editor" class="editor">
+  <form id="formEditor">
+    <h2>Editar trabajo</h2>
+    <div id="camposEditor"></div>
+    <div class="fila"><button class="principal">Guardar</button><button type="button" class="secundario" id="cancelarEditor">Cancelar</button></div>
+  </form>
+</dialog>
+<script src="tienda-git.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
