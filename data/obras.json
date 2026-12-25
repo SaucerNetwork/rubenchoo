@@ -30,6 +30,13 @@
  ],
  "obras": [
   {
+   "id": "prueba",
+   "categoria": "logos",
+   "titulo": "Prueba ñ",
+   "img": "img/obras/prueba.txt",
+   "min": "img/obras/prueba.txt"
+  },
+  {
    "id": "logo-network",
    "categoria": "logos",
    "titulo": "Saucerlandia Network",
